@@ -41,11 +41,6 @@ It is difficult to atomically execute general smart contract on multiple network
 
 To solve such problem, we need to be able to execute All or Nothing reservation contracts that exist in two different chains, rather than pegging to single blockchain. This is similar to Atomic commit protocol for distributed systems. To achieve this, each contract's state machine needs to lock the state required for "commit" at "prepare" phase. But it is not safe to enforce these requirements on each contract developers. Therefore, we decided to implement Atomic commit protocol in compliance with ics-004 and create a datastore that transparently meets the required locking protocol.
 
-## Maintainers
-
-- [Jun Kimura](https://github.com/bluele)
-- [Ryo Sato](https://github.com/3100)
-
 ## Contact
 
 Please contact us [here](https://form.run/@datachain-contact-en).
